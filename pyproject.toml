@@ -24,7 +24,7 @@ dependencies = [
 # local == CI (the gate is version-sensitive: a newer linter can flag new rules).
 dev = [
   "pytest>=9.2.0",
-  "httpx>=0.27",
+  "httpx>=0.29.0",
   "ruff==0.17.6",
   "pyright==1.1.414",
   "httpx2>=2.16.2",
