@@ -57,13 +57,6 @@ rotate_requested = "2026-11-28"
   healthchecks_check = "Change Manager OPs Check"
   note = "launchd com.devon.change-window 04:00; Keychain Claude/BWS_ACCESS_TOKEN_INFRA_DRIFT (broad account); an empty or refused bearer exits 1 and pings /fail; Healthchecks check Change Manager OPs Check (slug operations-check)"
 
-  [[credential.consumer]]
-  kind = "runtime-fetch"
-  repo = "security-standards"
-  ref = "scripts/factory-events-nightly.sh"
-  healthchecks_check = "factory-events"
-  note = "deployed to ~/.claude/bin; launchd com.devon.factory-events 03:30; Keychain Claude/BWS_ACCESS_TOKEN_VPS_BACKUP (broad account), fetched after /start, empty exits 1 and pings /fail; Healthchecks check factory-events (slug factory-events)"
-
 [[credential]]
 id = "change-manager-read-bearer"
 class = "change-manager-m2m-bearer"
