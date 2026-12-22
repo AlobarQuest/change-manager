@@ -43,7 +43,7 @@ jobs:
             ghcr.io/alobarquest/change-manager:${{ github.sha }}
       - name: Trigger Coolify redeploy
         run: |
-          curl -fsSL -X GET \
+          curl -fsSL -X POST \
             "${{ secrets.COOLIFY_DEPLOY_WEBHOOK }}" \
             -H "Authorization: Bearer ${{ secrets.COOLIFY_DEPLOY_TOKEN }}"
 
